@@ -1,0 +1,127 @@
+.courses{
+  display: flex;
+  background-color: #ffffff;
+    color: #333333;
+}
+
+.course{
+ margin: 5px;
+ background-color: #F4F6F8;
+ padding: 20px;
+ border-radius: 5px;
+
+}
+.course:hover{
+    transform: scale(1.03);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.course img{
+    height: 250px;
+    width: 370px;
+    border-radius: 5px;
+   
+}
+.course-container{
+flex-wrap: wrap;
+  background-color: #ffffff;
+    color: #333333;  
+    margin: 10px; 
+
+}
+h1{
+    text-align: center;
+    margin: 10px;
+    color: orange;
+}
+.course button{
+     padding: 8px;
+    margin: 10px;
+    background-color:#1A5276;
+    border-radius: 5px;
+     color:rgb(215, 102, 4);
+     font-weight: bold;
+}
+.course button:hover{
+    background-color:#2E86C1;
+    color: #333333;
+    
+}
+@media (min-width: 320px)  and (max-width: 768px)  {
+header{
+    position: fixed;
+    width: 100%;
+}
+header,footer{
+    background-color:#1A5276;
+    color: whitesmoke;
+    padding: 10px;
+}
+nav ul{
+    /* display: flex; */
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+nav a:hover,li:hover{
+    text-decoration:underline;
+    transform: scale(1.03);
+    transition: 0.3s ease;
+    color: #F39C12;
+    cursor: pointer;
+}
+
+.courses{
+  /* display: flex; */
+  flex-wrap: wrap;
+  background-color: #ffffff;
+    color: #333333;
+}
+
+.course{
+ /* margin: 5px; */
+ background-color: #F4F6F8;
+ padding: 10px;
+ border-radius: 5px;
+
+}
+.course:hover{
+    transform: scale(1.03);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.course img{
+    height: 100px;
+    width: 250px;
+    border-radius: 5px;
+   
+}
+.course-container{
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    color: #333333;  
+    /* margin: 10px;  */
+    border-radius: 5px;
+    padding: 10px;
+
+}
+h1{
+    text-align: center;
+    margin: 10px;
+    color: orange;
+}
+.course button{
+    padding: 8px;
+    margin: 10px;
+    background-color:#1A5276;
+    border-radius: 5px;
+     color:rgb(215, 102, 4);
+     font-weight: bold;
+}
+.course button:hover{
+    background-color:#2E86C1;
+    color: #333333;
+    
+}
+
+}
